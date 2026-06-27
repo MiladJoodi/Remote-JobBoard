@@ -1,0 +1,54 @@
+.job-description {
+    line-height: 1.6;
+  }
+  
+  .job-description u {
+  display: block;
+  font-weight: 600;
+  text-decoration: underline;
+  padding-top: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.job-description > *:first-child u {
+  padding-top: 0;
+}
+  
+  .job-description strong {
+    font-weight: 600;
+  }
+  
+  .job-description p {
+    margin: 0.75rem 0;
+  }
+  
+  .job-description ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin: 0.75rem 0;
+  }
+  
+  .job-description li {
+    margin: 0.35rem 0;
+  }
+  
+  .job-description a {
+    color: #2563eb;
+    text-decoration: underline;
+  }
+  
+  .job-description img[alt=""] {
+    display: none;
+  }
+  
+  .job-description .h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 1rem;
+  }
+  
+  .job-description .h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.75rem;
+  }

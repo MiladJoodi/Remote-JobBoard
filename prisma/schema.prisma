@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Job {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String
+  company     String
+  location    String?
+  remote      Boolean  @default(false)
+  description String
+  url         String
+  tags        String[] @default([])
+  jobType     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
