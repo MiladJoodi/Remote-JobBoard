@@ -9,9 +9,11 @@ export const metadata: Metadata = {
 };
 
 export default async function JobsPage() {
-    const jobs = await prisma.job.findMany({
-        orderBy: { createdAt: "desc" },
-    });
+    const res = await fetch("http://localhost:3000/api/jobs", {
+        cache: "no-store",
+      });
+
+      const jobs = await res.json();
 
     return (
         <div className="max-w-5xl mx-auto p-6">
