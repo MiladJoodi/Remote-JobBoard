@@ -16,12 +16,12 @@ export default function Home() {
         </p>
 
         <div className="flex flex-col items-center gap-3 pt-2 sm:flex-row sm:justify-center">
-          <Link
+          {/* <Link
             href="/jobs"
             className="cursor-not-allowed opacity-50 rounded-lg border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50"
           >
             Browse jobs
-          </Link>
+          </Link> */}
           <a
             href="https://github.com/MiladJoodi/Remote-JobBoard"
             target="_blank"
