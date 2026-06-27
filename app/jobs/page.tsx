@@ -1,6 +1,12 @@
 import { prisma } from "@/lib/prisma";
 import { stripHtml } from "@/lib/stripHtml";
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Remote Jobs",
+  description: "Browse remote job listings on Job Visa.",
+};
 
 export default async function JobsPage() {
     const jobs = await prisma.job.findMany({
@@ -9,7 +15,8 @@ export default async function JobsPage() {
 
     return (
         <div className="max-w-5xl mx-auto p-6">
-            <h1 className="text-3xl font-bold mb-6">Jobs</h1>
+            <h1 className="text-3xl font-bold mb-6">Job Visa</h1>
+            <p className="text-gray-600 mb-6">Remote job listings</p>
 
             <div className="grid gap-4">
                 {jobs.map((job) => (
